@@ -1,5 +1,6 @@
-package com.example.Spring_Security;
+package com.example.Spring_Security.controller;
 
+import com.example.Spring_Security.model.Student;
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.security.web.csrf.CsrfToken;
 import org.springframework.web.bind.annotation.GetMapping;

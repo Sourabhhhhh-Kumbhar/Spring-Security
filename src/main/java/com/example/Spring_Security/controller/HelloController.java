@@ -1,4 +1,4 @@
-package com.example.Spring_Security;
+package com.example.Spring_Security.controller;
 
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.web.bind.annotation.GetMapping;

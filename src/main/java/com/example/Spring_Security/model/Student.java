@@ -1,4 +1,4 @@
-package com.example.Spring_Security;
+package com.example.Spring_Security.model;
 
 
 import lombok.AllArgsConstructor;
